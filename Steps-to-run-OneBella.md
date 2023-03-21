@@ -15,7 +15,7 @@ Note: Windows doesn't like unsigned executables downloaded over the internet.  Y
 1. Go the Releases page and download the latest (*.zip) release
 2. Extract the zip file anywhere you want
 
-Note: MacOS doesn't like unsigned apps downloaded over the internet.  You will likely likely not be able to run _OneBella.app_ and will get a message about the file being "`corrupted`".  You can run the following to fix it
+Note: MacOS doesn't like unsigned apps downloaded over the internet.  You will likely likely not be able to run _OneBella.app_ and will get a message about the file being "`corrupted`".  Open a terminal and run the following to fix it
 
 `xattr -cr /path/to/BeeRock.app`
 
